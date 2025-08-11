@@ -60,8 +60,18 @@ function criarImagem(srcImagem){
 
 }
 
+function criarLegenda(srcLegenda){
+    const galeria = document.getElementById('galeria')
+    const legenda = document.createElement('figcaption')
+    legenda.src = srcLegenda.nome
+    imagem.appendChild(legenda)
+
+}
+
 function carregarImagens(){
     imagens.forEach(criarImagem)
+    imagens.forEach(criarLegenda)
+    
 }
 
 carregarImagens()
