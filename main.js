@@ -2,75 +2,73 @@
 
 const imagens = [
     {
-        nome: 'Imagem1',
+        nome: 'Please Please Me',
         url: './img/please_please_me.webp'
     },
     {
-        nome: 'Imagem2',
+        nome: 'Beatles For Sale',
         url: './img/Beatles_for_sale.webp'
     },
     {
-        nome: 'Imagem3',
+        nome: 'A Hard Days Night',
         url: './img/Hard_days_night.webp'
     },
     {
-        nome: 'Imagem4',
+        nome: 'Help',
         url: './img/help.webp'
     },
     {
-        nome: 'Imagem5',
+        nome: 'Rubber Soul',
         url: './img/Rubber_Soul.webp'
     },
     {
-        nome: 'Imagem6',
+        nome: 'Revolver',
         url: './img/Revolver.webp'
     },
     {
-        nome: 'Imagem7',
+        nome: 'Sgt Peppers',
         url: './img/Sgt_peppers.webp'
     },
     {
-        nome: 'Imagem8',
+        nome: 'Magical Mystery Tour',
         url: './img/magical_mystery_tour.webp'
     },
     {
-        nome: 'Imagem9',
+        nome: 'Yellow Submarine',
         url: './img/yellow_submarine.webp'
     },
     {
-        nome: 'Imagem10',
+        nome: 'White Album',
         url: './img/White_album.webp'
     },
     {
-        nome: 'Imagem11',
+        nome: 'Let it Be',
         url: './img/Ley_it_be.webp'
     },
     {
-        nome: 'Imagem12',
+        nome: 'Abbey Road',
         url: './img/Abbey_Road.webp'
     }
 
 ]
+const galeria = document.getElementById('galeria')
 
 function criarImagem(srcImagem){
-    const galeria = document.getElementById('galeria')
+    const containerDiv = document.createElement('div')
     const imagem = document.createElement('img')
+    const legenda = document.createElement('p')
     imagem.src = srcImagem.url
-    galeria.appendChild(imagem)
+    legenda.textContent = srcImagem.nome
 
-}
+    galeria.appendChild(containerDiv)
+    containerDiv.append(imagem)
+    containerDiv.append(legenda)
 
-function criarLegenda(srcLegenda){
-    const galeria = document.getElementById('galeria')
-    const legenda = document.createElement('figcaption')
-    legenda.src = srcLegenda.nome
-    imagem.appendChild(legenda)
+    }
 
-}
 
 function carregarImagens(){
     imagens.forEach(criarImagem)
-    imagens.forEach(criarLegenda)
     
 }
 
